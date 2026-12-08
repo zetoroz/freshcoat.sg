@@ -266,6 +266,36 @@
     "modified": "2027-01-05"
   },
   {
+    "slug": "ceiling-painting",
+    "title": "Ceiling painting: cost per room, whole flat, and how to get an even finish",
+    "seo_title": "Ceiling painting in Singapore: cost for HDB flats and condos",
+    "description": "What ceiling painting costs in Singapore per room and for a whole HDB flat, which paint to use on bathroom and kitchen ceilings, and why ceilings show patchy if done badly.",
+    "lead": "Painting the ceilings of a whole HDB flat usually costs S$300 to S$600 in Singapore, or about S$60 to S$150 for a single room. Bathroom and kitchen ceilings cost more because they need cleaning, sealing and anti-mould paint. Ceilings are best done before the walls, in a flat white matt paint.",
+    "category": "Ceilings",
+    "date": "2027-01-08",
+    "wa_msg": "I'd like a quote to paint my ceilings. Flat type and which rooms:",
+    "faq": [
+      [
+        "How much does it cost to paint ceilings in an HDB flat?",
+        "Usually S$300 to S$600 for all the ceilings in a 3 to 5-room flat, and S$60 to S$150 for a single room. Water stains, mould or a high ceiling add to the price. Your price is confirmed on quote."
+      ],
+      [
+        "What paint should I use on the ceiling?",
+        "A flat or matt white ceiling paint for bedrooms and the living room, because it hides small bumps and roller marks. Use an anti-mould paint in bathrooms and the kitchen."
+      ],
+      [
+        "Should I paint the ceiling or the walls first?",
+        "The ceiling first. Drips and roller spatter land on the walls, which are then painted over."
+      ],
+      [
+        "Why does my painted ceiling look patchy?",
+        "Usually because it was painted in strong side light, rolled in different directions, or one coat was patched instead of the whole ceiling being recoated. Old stains bleeding through also show as patches if they were not sealed first."
+      ]
+    ],
+    "image_alt": "A painter seen from behind on a low ladder rolling white paint onto the ceiling of an empty HDB bedroom",
+    "modified": "2027-01-08"
+  },
+  {
     "slug": "sealer-primer-before-painting",
     "title": "Sealer and primer before painting: when you need it",
     "seo_title": "Wall sealer and primer before painting: when you need it in Singapore",
@@ -294,6 +324,36 @@
     ],
     "image_alt": "A painter applying a clear sealer coat with a roller to a freshly patched wall",
     "modified": "2027-01-12"
+  },
+  {
+    "slug": "door-gate-painting",
+    "title": "Door and gate painting: main door, room doors and metal gates",
+    "seo_title": "Door and gate painting in Singapore: price and paint types",
+    "description": "What it costs to repaint a main door, bedroom doors and a metal gate in Singapore, which paint suits wood and metal, and what HDB allows on the corridor side.",
+    "lead": "Repainting a door with its frame in Singapore usually costs S$60 to S$120 per door. A main door, frames and metal gate together usually cost S$100 to S$250. Wood doors take a water-based or enamel paint; metal gates need rust treatment and a metal primer first, or the rust bleeds through within months.",
+    "category": "Paint",
+    "date": "2027-01-15",
+    "wa_msg": "I'd like a quote to paint my doors or gate. What needs painting, and my area:",
+    "faq": [
+      [
+        "How much does it cost to paint a door in Singapore?",
+        "Usually S$60 to S$120 for one door with its frame, both sides. A main door, frames and gate together usually cost S$100 to S$250. Your price is confirmed on quote."
+      ],
+      [
+        "What paint should I use on a metal gate?",
+        "Remove loose rust, apply a rust-inhibiting metal primer, then two coats of enamel or a dedicated metal paint. Paint straight onto rust peels quickly."
+      ],
+      [
+        "Can I change the colour of my HDB main door?",
+        "Check with your Town Council first. The corridor side of the main door and gate faces common property, and some estates have rules on colours for a uniform look."
+      ],
+      [
+        "How long before I can close a freshly painted door?",
+        "Usually a few hours for water-based paint and longer for oil-based enamel. Leave the door slightly open until it is dry to the touch, or the paint sticks to the frame."
+      ]
+    ],
+    "image_alt": "A white-painted bedroom door and frame in an HDB flat with a small paint brush resting on a tin lid",
+    "modified": "2027-01-15"
   },
   {
     "slug": "skim-coat-plastering",
@@ -326,6 +386,36 @@
     "modified": "2027-01-19"
   },
   {
+    "slug": "wall-crack-repair",
+    "title": "Wall crack repair: hairline cracks, plaster cracks and when to call HDB",
+    "seo_title": "Wall crack repair in Singapore: cost, causes and when to worry",
+    "description": "Which wall cracks are cosmetic and which need HDB to look at them, what crack filling and repainting cost in Singapore, and why some cracks come back after painting.",
+    "lead": "Most wall cracks in Singapore flats are hairline cracks in the plaster or paint, and filling and repainting them usually costs S$80 to S$200 per area. Wide cracks, cracks with rust stains, or concrete bulging or falling off can be spalling concrete, which needs proper repair, and in HDB flats should be reported to HDB.",
+    "category": "Walls",
+    "date": "2027-01-22",
+    "wa_msg": "I have cracks in my wall I'd like fixed. Rough size, and my area:",
+    "faq": [
+      [
+        "How much does wall crack repair cost in Singapore?",
+        "Usually S$80 to S$200 to fill and repaint cracks on one wall area, and S$2 to S$4 per square foot for skim coating a badly cracked wall. Spalling concrete repair is quoted separately. Your price is confirmed on quote."
+      ],
+      [
+        "Are hairline cracks in an HDB wall dangerous?",
+        "Thin hairline cracks in plaster or paint are common and usually cosmetic. Cracks that are wide, growing, diagonal from window corners, or show rust stains should be looked at."
+      ],
+      [
+        "Why did the crack come back after I painted over it?",
+        "Filling a crack with ordinary paint or rigid filler does not allow for movement. A flexible filler, or bridging the crack with mesh tape before skim coating, holds better."
+      ],
+      [
+        "Will HDB repair cracks in my flat?",
+        "Cosmetic plaster cracks are the owner's responsibility. Report spalling concrete, or anything that looks structural, to HDB and let them assess it and advise on any help available."
+      ]
+    ],
+    "image_alt": "A thin crack running across a white painted wall in an HDB flat, with a filling knife and filler nearby",
+    "modified": "2027-01-22"
+  },
+  {
     "slug": "water-stains-on-ceiling",
     "title": "Water stains on the ceiling: fix the leak first, then repaint",
     "seo_title": "Water stains on ceiling in Singapore: how to repaint after a leak",
@@ -354,5 +444,35 @@
     ],
     "image_alt": "A brown water stain spreading across a white bathroom ceiling in an older HDB flat",
     "modified": "2027-01-26"
+  },
+  {
+    "slug": "peeling-paint",
+    "title": "Peeling paint on walls and ceilings: causes and how to fix it for good",
+    "seo_title": "Peeling paint in Singapore: why walls peel and what the fix costs",
+    "description": "Why paint peels and bubbles on walls and ceilings in Singapore flats, how to tell damp from bad preparation, and what scraping, sealing and repainting cost.",
+    "lead": "Paint peels in Singapore flats mostly because of damp, from leaks, condensation or rising moisture, or because it was painted over dust, old flaking paint or a surface with no sealer. Scraping, sealing and repainting a peeling wall usually costs S$150 to S$300. Painting over peeling paint without fixing the cause brings it back within months.",
+    "category": "Walls",
+    "date": "2027-01-29",
+    "wa_msg": "I have peeling paint I'd like fixed. Which room, and my area:",
+    "faq": [
+      [
+        "Why is the paint peeling off my wall?",
+        "Most often damp behind the paint, from a leak, condensation or a wet wall, or poor preparation such as paint over dust, chalky old paint or bare plaster with no sealer."
+      ],
+      [
+        "How much does it cost to fix peeling paint?",
+        "Usually S$150 to S$300 to scrape, seal and repaint one wall, and S$100 to S$250 for a bathroom ceiling. If damp is the cause, fixing the leak is a separate cost. Your price is confirmed on quote."
+      ],
+      [
+        "Can I paint over peeling paint?",
+        "No. New paint sticks to the loose paint, which keeps lifting. Scrape back to a firm edge, sand, seal, and then paint."
+      ],
+      [
+        "Why is paint bubbling on my bathroom ceiling?",
+        "Steam condenses on the ceiling and soaks into the paint. Bubbles that are wet inside, or a ceiling under another flat's bathroom, can also mean a leak from above."
+      ]
+    ],
+    "image_alt": "Paint peeling in curled flakes from a damp lower wall in an HDB flat, exposing grey plaster underneath",
+    "modified": "2027-01-29"
   }
 ]
