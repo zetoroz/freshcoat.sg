@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "hdb-painting-cost-singapore",
+    "title": "HDB painting cost: 3-room, 4-room and 5-room prices",
+    "seo_title": "HDB painting cost in Singapore: 3-room, 4-room, 5-room prices",
+    "description": "Typical prices to repaint a 3-room, 4-room, 5-room or Executive HDB flat in Singapore, what is included, how long it takes, and what pushes the quote up.",
+    "lead": "Repainting a whole HDB flat in Singapore usually costs S$600 to S$1,200 for a 3-room, S$800 to S$1,500 for a 4-room and S$1,000 to S$1,800 for a 5-room, for walls and ceilings in standard paint.",
+    "category": "Prices",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "I'd like to repaint my HDB flat. My flat type and area are:",
+    "faq": [
+      [
+        "How much does it cost to paint a 4-room HDB flat?",
+        "Usually S$800 to S$1,500 for walls and ceilings in standard emulsion paint. Repairs, colour changes and premium paint add to it. Your price is confirmed on quote."
+      ],
+      [
+        "Does the price include ceilings?",
+        "Many whole-flat quotes include walls and ceilings, but not all. Check whether ceilings, doors, frames and grilles are in the quote before comparing prices."
+      ],
+      [
+        "How many coats are needed?",
+        "Usually a sealer and two coats on walls in fair condition. A big colour change or patched walls can need a third."
+      ],
+      [
+        "Can I stay in the flat while it is painted?",
+        "Yes. It takes a little longer, because furniture is moved room by room. Water-based paints have little smell once dry."
+      ]
+    ],
+    "image_alt": "An empty, freshly painted HDB living room in warm white"
+  },
+  {
+    "slug": "mould-on-walls",
+    "title": "Mould on walls: how to remove it and stop it coming back",
+    "seo_title": "Mould on walls in Singapore: removal, repainting cost and prevention",
+    "description": "Why mould grows on walls in Singapore homes, how to tell condensation from a leak, how to remove it, and what treating and repainting a wall costs.",
+    "lead": "Treating a mouldy wall and repainting it with anti-mould paint usually costs S$150 to S$350 in Singapore, or S$300 to S$600 for a whole room. Small patches can be cleaned at home, but mould that keeps returning needs the wall treated, not just painted over.",
+    "category": "Mould",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "I have mould on my walls or ceiling. My flat type and area are:",
+    "faq": [
+      [
+        "Why does mould keep coming back on my wall?",
+        "Mould grows into the paint and plaster, so wiping or painting over it leaves the roots behind. The moisture source, condensation or a leak, also has to be dealt with."
+      ],
+      [
+        "Can I just use bleach?",
+        "Bleach lightens the stain but rarely kills mould inside porous paint and plaster, so it usually returns. Use a mould cleaner made for walls, and never mix bleach with other cleaners."
+      ],
+      [
+        "Is mould on walls harmful?",
+        "Small patches are mostly a cleaning problem, but mould can irritate the airways of people with asthma or allergies. Treat it rather than leave it to spread."
+      ],
+      [
+        "What paint stops mould?",
+        "An anti-mould interior paint over a fungicidal wash and a suitable primer. Paint alone will not stop mould if the room stays damp, so ventilation matters as much."
+      ]
+    ],
+    "image_alt": "Black mould spreading across the corner of a bedroom wall and ceiling near a window"
+  },
+  {
+    "slug": "handover-painting-rental-flat",
+    "title": "Repainting a rented flat before handover: what tenants should know",
+    "seo_title": "Repainting a rental flat before handover in Singapore",
+    "description": "When Singapore tenants need to repaint before returning a rental flat, touch-up versus full repaint, typical costs, and how to avoid a deposit deduction.",
+    "lead": "A handover touch-up in Singapore usually costs S$150 to S$400, and a full repaint of a rented HDB flat S$600 to S$1,800. Whether you need either depends on your tenancy agreement and the state of the walls.",
+    "category": "Handover",
+    "date": "2026-12-15",
+    "modified": "2026-12-15",
+    "wa_msg": "I need a touch-up before my tenancy handover. My flat type and area are:",
+    "faq": [
+      [
+        "Do tenants have to repaint when moving out?",
+        "Only if the tenancy agreement says so. Many agreements ask for the flat to be returned in the same condition, fair wear and tear excepted, and some specifically require repainting."
+      ],
+      [
+        "Can the landlord deduct painting from my deposit?",
+        "If the walls are damaged beyond fair wear and tear, or the agreement requires repainting, the landlord may deduct a reasonable cost. A touch-up before the inspection is usually cheaper."
+      ],
+      [
+        "What if I do not know the original colour?",
+        "Ask your landlord or agent for the paint brand and code. If no one knows, a painter can match it from a small sample."
+      ]
+    ],
+    "image_alt": "A bedroom wall with filled nail holes and patches, ready for repainting before handover"
+  }
+]

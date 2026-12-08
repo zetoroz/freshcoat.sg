@@ -1,0 +1,55 @@
+{
+  "brand": "FreshCoat",
+  "domain": "freshcoat.sg",
+  "url": "https://freshcoat.sg",
+  "wa": "6586115854",
+  "ga4": "",
+  "theme_color": "#f7f1e8",
+  "fonts": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap",
+  "faq_icon": "plus",
+  "fab_label": "WhatsApp us",
+  "fab_msg": "I'd like a painting quote. My flat type and area are:",
+  "home_guides": 3,
+  "home": {
+    "title": "House painting in Singapore with prices up front | FreshCoat",
+    "description": "Repainting an HDB flat or condo, touching up for a tenancy handover, or fixing mouldy walls? See typical Singapore painting prices, then send one WhatsApp message."
+  },
+  "guides_index": {
+    "title": "Painting cost guides for Singapore homes | FreshCoat",
+    "description": "Plain guides to what house painting costs in Singapore, from whole-flat repaints to handover touch-ups and mould.",
+    "h1": "Painting guides",
+    "intro": "What repainting costs in Singapore, what changes the price, and how to get a rented flat ready for handover."
+  },
+  "guide_cta": {
+    "title": "Want a price for your walls?",
+    "text": "Send us your flat type, which rooms, and a few photos on WhatsApp. We will reply with a price range.",
+    "label": "Send photos on WhatsApp"
+  },
+  "guide_faq_heading": "Common questions",
+  "related_heading": "More painting guides",
+  "guides_empty": "New painting guides are on the way. Check back soon.",
+  "llms_summary": "FreshCoat publishes typical Singapore prices for home painting (whole-flat repaints, single rooms, tenancy handover touch-ups, skim coat and mould treatment) and takes enquiries on WhatsApp. Prices are typical ranges, confirmed on quote.",
+  "faq": [
+    [
+      "How much does it cost to paint an HDB flat?",
+      "Typical whole-flat repaints run S$600 to S$1,200 for a 3-room flat, S$800 to S$1,500 for a 4-room and S$1,000 to S$1,800 for a 5-room. Your price is confirmed on quote."
+    ],
+    [
+      "Is the paint included in the price?",
+      "Usually, for standard emulsion paint in the colours you choose. Premium and specialty paints cost extra, so check that the quote names the paint."
+    ],
+    [
+      "How long does painting a flat take?",
+      "A whole HDB flat usually takes one to three days, depending on its size, the state of the walls and whether you are living in it at the time."
+    ],
+    [
+      "Do I need to move my furniture?",
+      "Furniture is normally moved to the middle of each room and covered. Clear away small items, photos and anything fragile beforehand."
+    ],
+    [
+      "What should I send on WhatsApp?",
+      "Your flat type, which rooms need painting, a few photos of the walls, and your area. That is enough for a price range."
+    ]
+  ],
+  "og_image": "/assets/img/home-og.jpg"
+}
