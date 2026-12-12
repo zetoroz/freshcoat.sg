@@ -1,7 +1,7 @@
 {
-  "brand": "FreshCoat",
-  "domain": "freshcoat.sg",
-  "url": "https://freshcoat.sg",
+  "brand": "FirstCoat Painters",
+  "domain": "firstcoat.sg",
+  "url": "https://firstcoat.sg",
   "indexnow_key": "f4969b5713c5e426bbf22259b8f6309e",
   "wa": "6586115854",
   "ga4": "G-WDH427Q273",
@@ -12,11 +12,11 @@
   "fab_msg": "I'd like a painting quote. My flat type and area are:",
   "home_guides": 3,
   "home": {
-    "title": "House painting in Singapore with prices up front | FreshCoat",
+    "title": "House painting in Singapore with prices up front | FirstCoat Painters",
     "description": "Repainting an HDB flat or condo, touching up for a tenancy handover, or fixing mouldy walls? See typical Singapore painting prices, then send one WhatsApp message."
   },
   "guides_index": {
-    "title": "Painting cost guides for Singapore homes | FreshCoat",
+    "title": "Painting cost guides for Singapore homes | FirstCoat Painters",
     "description": "Plain guides to what house painting costs in Singapore, from whole-flat repaints to handover touch-ups and mould.",
     "h1": "Painting guides",
     "intro": "What repainting costs in Singapore, what changes the price, and how to get a rented flat ready for handover."
@@ -29,7 +29,7 @@
   "guide_faq_heading": "Common questions",
   "related_heading": "More painting guides",
   "guides_empty": "New painting guides are on the way. Check back soon.",
-  "llms_summary": "FreshCoat publishes typical Singapore prices for home painting (whole-flat repaints, single rooms, tenancy handover touch-ups, skim coat and mould treatment) and takes enquiries on WhatsApp. Prices are typical ranges, confirmed on quote.",
+  "llms_summary": "FirstCoat Painters publishes typical Singapore prices for home painting (whole-flat repaints, single rooms, tenancy handover touch-ups, skim coat and mould treatment) and takes enquiries on WhatsApp. Prices are typical ranges, confirmed on quote.",
   "faq": [
     [
       "How much does it cost to paint an HDB flat?",

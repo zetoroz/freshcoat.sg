@@ -1,6 +1,6 @@
 # Stage 1 reference: oura (from VoltAgent/awesome-design-md, MIT)
 
-Extracted design system only. Brand names, logos and proprietary fonts are NOT used on freshcoat.sg.
+Extracted design system only. Brand names, logos and proprietary fonts are NOT used on firstcoat.sg.
 
 ```yaml
 version: alpha

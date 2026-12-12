@@ -1,4 +1,4 @@
-# FreshCoat design system
+# FirstCoat design system
 
 World: warm, editorial and crafted, like a paint swatch book. Cream paper, earth and sage tones, a light serif for headlines. Derived from the Oura reference (REFERENCE.md); no Oura names, logos or fonts are used.
 
